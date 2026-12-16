@@ -1,8 +1,10 @@
-<img src="./assets/workflow.svg" width="100%" alt="Jo Seungho · Full-stack developer · Manufacturing systems &amp; AI agents">
+<img src="./assets/workflow.svg" width="100%" alt="Jo Seungho · Full-stack developer · Building software with AI agents">
 
-제조 현장의 **ERP·MES**를 개발합니다. 요즘은 현업 담당자가 직접 규칙을 정하고 결과를 검토하는 **AI 에이전트**를 만듭니다.
+**AI 에이전트를 활용해 소프트웨어를 설계하고 구현하는 풀스택 개발자입니다.**
 
-자동화를 설계할 때는 어디서 사람의 승인이 필요한지, 나중에 데이터가 바뀐 이유를 어떻게 확인할지 먼저 고민합니다.
+Claude Code로 요구사항을 작은 작업으로 나누고, 에이전트가 작성한 코드를 리뷰하고 테스트합니다. 반복되는 작업은 스킬과 플러그인으로 만들고, 필요한 도구는 MCP로 연결합니다.
+
+제조업에서 생산과 물류를 다루는 ERP·MES를 개발한 경험도 있습니다.
 
 ### 공개 프로젝트
 
@@ -20,6 +22,7 @@
 
 ### 주로 쓰는 기술
 
+**AI 도구**　Claude Code · MCP · Deep Agents  
 **Backend**　Java · Spring Boot · MyBatis · Python  
 **Frontend**　JavaScript · React · Nexacro  
 **Database**　PostgreSQL · Oracle · SQL Server
