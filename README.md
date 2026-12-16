@@ -1,4 +1,4 @@
-<img src="./assets/workflow.svg?v=3f83b857" width="100%" alt="Jo Seungho · Full-stack developer · Building software with AI agents">
+<img src="https://raw.githubusercontent.com/jo-seungho/jo-seungho/0a03714bd5dac7dd9e3e8d3bc71c477e3e0d6d89/assets/workflow.svg" width="100%" alt="Jo Seungho · Full-stack developer · Building software with AI agents">
 
 **AI 에이전트를 활용해 소프트웨어를 설계하고 구현하는 풀스택 개발자입니다.**
 
