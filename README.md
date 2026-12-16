@@ -1,47 +1,29 @@
-<div align=center>
-<h3> 🍀 Hi! I'm Seungho JO 🍀</h3>
-  
-I'm Web developer.
+<img src="./assets/workflow.svg" width="100%" alt="Jo Seungho · Full-stack developer · Manufacturing systems &amp; AI agents">
 
-My main focus is Java, JavaScript, HTML
+제조 현장의 생산과 물류를 다루는 **ERP·MES**를 개발합니다. 요즘은 현업 담당자가 직접 업무 규칙을 정하고 결과를 검토할 수 있는 **AI 에이전트**를 만듭니다.
 
-  ##
-<h3>🔥Skills🔥</h3>
-<img src="https://img.shields.io/badge/html5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-<img src="https://img.shields.io/badge/css-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-<img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-<img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black">
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=Git&logoColor=white"> <br/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=MySQL&logoColor=white"/>
-<img src="https://img.shields.io/badge/JAVA-007396?style=for-the-badge&logo=java&logoColor=white">
-<img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=Spring&logoColor=white">
-<img src="https://img.shields.io/badge/oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white">
-<img src="https://img.shields.io/badge/jquery-0769AD?style=for-the-badge&logo=jquery&logoColor=white">
-<img src="https://img.shields.io/badge/apache tomcat-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=white">
+자동화를 설계할 때는 어디서 사람의 승인이 필요한지, 나중에 데이터가 바뀐 이유를 어떻게 확인할지 먼저 고민합니다.
 
+### 공개 프로젝트
 
-<h3>💙I Like...💙</h3>
+#### [Flow Sentinel ↗](https://github.com/jo-seungho/flow-sentinel)　`Python` `Deep Agents`
 
-  💪 Exercise, 💻 Programing, 🎵 Music, 📽️ Watching Movie
-  
-##
+“두 시간 안에 꽃다발 배달 되나요?” 급한 주문은 사장님이 직접 확인해야 합니다. Flow Sentinel은 사장님이 말로 설명한 업무 방식을 계획서로 만들고, 승인받은 규칙에 따라 고객 문의를 처리합니다.
 
-  <br>
+[꽃집 업무 예시](https://github.com/jo-seungho/flow-sentinel/blob/dev/data/owners/flower/procedure.md) · [실행 및 평가 방법](https://github.com/jo-seungho/flow-sentinel#readme)
 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=jo-seungho&show_icons=true&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
-</div>
+#### [OntoFlow ↗](https://github.com/jo-seungho/ontoflow)　`Ontology` `Workflow`
 
-<!--
-**jo-seungho/jo-seungho** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+업무 데이터와 처리 절차를 연결하는 아키텍처를 설계합니다. 실행 중 임시로 쓰는 값과 실제로 저장한 값을 구분하고, 어떤 단계에서 누가 변경을 승인했는지 추적하는 구조를 문서로 정리했습니다.
 
-Here are some ideas to get you started:
+[설계 개요](https://github.com/jo-seungho/ontoflow/blob/main/docs/ko/01-overview.md) · [상태와 변경 이력](https://github.com/jo-seungho/ontoflow/blob/main/docs/ko/07-state-history.md)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 주로 쓰는 기술
+
+**Backend**　Java · Spring Boot · MyBatis · Python  
+**Frontend**　JavaScript · React · Nexacro  
+**Database**　PostgreSQL · Oracle · SQL Server
+
+---
+
+🍀 일 밖에서는 운동과 음악, 영화를 좋아합니다.
