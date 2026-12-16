@@ -12,11 +12,10 @@
 
 [꽃집 업무 예시](https://github.com/jo-seungho/flow-sentinel/blob/dev/data/owners/flower/procedure.md) · [실행 및 평가 방법](https://github.com/jo-seungho/flow-sentinel#readme)
 
-#### [OntoFlow ↗](https://github.com/jo-seungho/ontoflow)　`Ontology` `Workflow`
+#### [Hanpyeong ↗](https://github.com/jo-seungho/hanpyeong)　`Simulator` `3D/2D`
 
 업무 데이터와 처리 절차를 연결하는 아키텍처를 설계합니다. 실행 중 임시로 쓰는 값과 실제로 저장한 값을 구분하고, 어떤 단계에서 누가 변경을 승인했는지 추적하는 구조를 문서로 정리했습니다.
 
-[설계 개요](https://github.com/jo-seungho/ontoflow/blob/main/docs/ko/01-overview.md) · [상태와 변경 이력](https://github.com/jo-seungho/ontoflow/blob/main/docs/ko/07-state-history.md)
 
 ### 주로 쓰는 기술
 
