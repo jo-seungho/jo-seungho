@@ -1,6 +1,6 @@
-<img src="https://raw.githubusercontent.com/jo-seungho/jo-seungho/0a03714bd5dac7dd9e3e8d3bc71c477e3e0d6d89/assets/workflow.svg" width="100%" alt="Jo Seungho · Full-stack developer · Building software with AI agents">
+<img src="https://raw.githubusercontent.com/jo-seungho/jo-seungho/2c07c624fcfc187674c3274e71b881930cbd0ba3/assets/workflow.svg" width="100%" alt="Jo Seungho · AX Developer · Building software with AI agents">
 
-**AI 에이전트를 활용해 소프트웨어를 설계하고 구현하는 풀스택 개발자입니다.**
+**AI 에이전트를 활용해 소프트웨어를 설계하고 구현하는 AX Developer입니다.**
 
 Claude Code로 요구사항을 작은 작업으로 나누고, 에이전트가 작성한 코드를 리뷰하고 테스트합니다. 반복되는 작업은 스킬과 플러그인으로 만들고, 필요한 도구는 MCP로 연결합니다.
 
