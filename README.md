@@ -27,8 +27,6 @@
 
 ---
 
+[![첫선 제1회 출품작](https://silsokplus.com/assets/expo/badge-1st.svg?v=2)](https://cheotseon.com/?booth=entry-mxphx02a-6lfkr&utm_source=badge&utm_medium=embed)
+
 [![한평배치 — 첫선 실시간 투표 배지](https://cheotseon.com/api/expo/badge?slug=entry-mxphx02a-6lfkr)](https://cheotseon.com/?booth=entry-mxphx02a-6lfkr&utm_source=badge&utm_medium=embed)
-
----
-
-🍀 취미는 운동, 음악 감상, 영화 감상입니다.
