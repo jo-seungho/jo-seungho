@@ -1,31 +1,31 @@
 <img src="https://raw.githubusercontent.com/jo-seungho/jo-seungho/2c07c624fcfc187674c3274e71b881930cbd0ba3/assets/workflow.svg" width="100%" alt="Jo Seungho · AX Developer · Building software with AI agents">
 
-**AI 에이전트를 활용해 소프트웨어를 설계하고 구현하는 AX Developer입니다.**
+**I’m an AX Developer who designs and builds software with AI agents.**
 
-요구사항을 기능별로 나눠 AI 에이전트를 활용해 구현합니다. 코드는 직접 검토하고, 테스트를 통해 각 기능이 요구사항에 맞게 동작하는지 확인하는 절차를 중요하게 여깁니다. 반복되는 개발 절차는 스킬과 플러그인으로 자동화하고, MCP로 외부 도구를 연결하여 AI 에이전트를 활용한 개발/업무 생산성 증가에 관심이 많습니다.
+I break down requirements into individual features and use AI agents to implement them. I review the code myself and run tests to make sure each feature meets its requirements. I’m especially interested in how AI agents can make software development and day-to-day work more efficient. I use skills and plugins to automate repetitive development tasks and MCP to connect agents to external tools.
 
-### 공개 프로젝트
+### Public Projects
 
 #### [Flow Sentinel ↗](https://github.com/jo-seungho/flow-sentinel)　`Python` `Deep Agents`
 
-“두 시간 안에 꽃다발 배달 되나요?” 급한 주문은 사장님이 직접 확인해야 합니다. Flow Sentinel은 사장님이 말로 설명한 업무 방식을 계획서로 만들고, 승인받은 규칙에 따라 고객 문의를 처리합니다.
+“Can you deliver a bouquet within two hours?” Rush orders like this need the shop owner’s approval. Flow Sentinel turns the owner’s description of how they work into a step-by-step plan, then handles customer inquiries using rules the owner has approved.
 
-[꽃집 업무 예시](https://github.com/jo-seungho/flow-sentinel/blob/dev/data/owners/flower/procedure.md) · [실행 및 평가 방법](https://github.com/jo-seungho/flow-sentinel#readme)
+[Flower shop example](https://github.com/jo-seungho/flow-sentinel/blob/dev/data/owners/flower/procedure.md) · [How to run and evaluate Flow Sentinel](https://github.com/jo-seungho/flow-sentinel#readme)
 
 #### [Hanpyeong ↗](https://github.com/jo-seungho/hanpyeong)　`Simulator` `3D/2D`
 
-방 구조에 맞게 가구를 배치해보며 가구 배치 등을 미리 시뮬레이션 해볼 수 있습니다.
+Hanpyeong lets you try out different furniture arrangements in a 2D or 3D model of your room before moving anything.
 
 
-### 주로 쓰는 기술
+### Tech Stack
 
-**AI 도구**　Claude Code · MCP · Deep Agents  
+**AI Tools**　Claude Code · MCP · Deep Agents  
 **Backend**　Java · Spring Boot · MyBatis · Python  
 **Frontend**　JavaScript · React · Nexacro  
 **Database**　PostgreSQL · Oracle
 
 ---
 
-[![첫선 제1회 출품작](https://silsokplus.com/assets/expo/badge-1st.svg?v=2)](https://cheotseon.com/?booth=entry-mxphx02a-6lfkr&utm_source=badge&utm_medium=embed)
+[![Entry in the inaugural Cheotseon competition](https://silsokplus.com/assets/expo/badge-1st.svg?v=2)](https://cheotseon.com/?booth=entry-mxphx02a-6lfkr&utm_source=badge&utm_medium=embed)
 
-[![한평배치 — 첫선 실시간 투표 배지](https://cheotseon.com/api/expo/badge?slug=entry-mxphx02a-6lfkr)](https://cheotseon.com/?booth=entry-mxphx02a-6lfkr&utm_source=badge&utm_medium=embed)
+[![Hanpyeong live voting badge for Cheotseon](https://cheotseon.com/api/expo/badge?slug=entry-mxphx02a-6lfkr)](https://cheotseon.com/?booth=entry-mxphx02a-6lfkr&utm_source=badge&utm_medium=embed)
