@@ -22,7 +22,7 @@
 **AI 도구**　Claude Code · MCP · Deep Agents  
 **Backend**　Java · Spring Boot · MyBatis · Python  
 **Frontend**　JavaScript · React · Nexacro  
-**Database**　PostgreSQL · Oracle · SQL Server
+**Database**　PostgreSQL · Oracle
 
 ---
 
