@@ -1,31 +1,32 @@
-<img src="https://raw.githubusercontent.com/jo-seungho/jo-seungho/2c07c624fcfc187674c3274e71b881930cbd0ba3/assets/workflow.svg" width="100%" alt="Jo Seungho · AX Developer · Building software with AI agents">
+<img src="https://raw.githubusercontent.com/jo-seungho/jo-seungho/dev/assets/workflow.svg" width="100%" alt="Jo Seungho · AX Developer · Building software with AI agents">
 
-**I’m an AX Developer who designs and builds software with AI agents.**
+I turn requirements into small, testable features. AI agents help me implement them. I review the code and test each feature against the original requirements.
 
-I break down requirements into individual features and use AI agents to implement them. I review the code myself and run tests to make sure each feature meets its requirements. I’m especially interested in how AI agents can make software development and day-to-day work more efficient. I use skills and plugins to automate repetitive development tasks and MCP to connect agents to external tools.
+I use skills and plugins to automate recurring tasks and MCP to connect agents to the tools I work with.
 
-### Public Projects
+### Selected projects
 
-#### [Flow Sentinel ↗](https://github.com/jo-seungho/flow-sentinel)　`Python` `Deep Agents`
+<a href="https://github.com/jo-seungho/flow-sentinel"><img src="https://raw.githubusercontent.com/jo-seungho/jo-seungho/dev/assets/flow-sentinel.svg" width="100%" alt="Flow Sentinel · An AI assistant that follows a shop owner’s rules and asks for approval on rush orders. Built with Python and Deep Agents."></a>
 
-“Can you deliver a bouquet within two hours?” Rush orders like this need the shop owner’s approval. Flow Sentinel turns the owner’s description of how they work into a step-by-step plan, then handles customer inquiries using rules the owner has approved.
+[**Flow Sentinel**](https://github.com/jo-seungho/flow-sentinel)　·　[Flower shop example](https://github.com/jo-seungho/flow-sentinel/blob/dev/data/owners/flower/procedure.md)　·　[Run and evaluate](https://github.com/jo-seungho/flow-sentinel#readme)
 
-[Flower shop example](https://github.com/jo-seungho/flow-sentinel/blob/dev/data/owners/flower/procedure.md) · [How to run and evaluate Flow Sentinel](https://github.com/jo-seungho/flow-sentinel#readme)
+<a href="https://jo-seungho.github.io/hanpyeong/"><img src="https://raw.githubusercontent.com/jo-seungho/jo-seungho/dev/assets/hanpyeong.svg" width="100%" alt="Hanpyeong · Arrange furniture, check door clearance in 2D and explore your room in 3D. Built with TypeScript and React."></a>
 
-#### [Hanpyeong ↗](https://github.com/jo-seungho/hanpyeong)　`Simulator` `3D/2D`
+[**Try Hanpyeong ↗**](https://jo-seungho.github.io/hanpyeong/)　·　[Source code](https://github.com/jo-seungho/hanpyeong)　·　[Cheotseon entry](https://cheotseon.com/?booth=entry-mxphx02a-6lfkr)
 
-Hanpyeong lets you try out different furniture arrangements in a 2D or 3D model of your room before moving anything.
-
-
-### Tech Stack
-
-**AI Tools**　Claude Code · MCP · Deep Agents  
-**Backend**　Java · Spring Boot · MyBatis · Python  
-**Frontend**　JavaScript · React · Nexacro  
-**Database**　PostgreSQL · Oracle
-
----
+<details>
+<summary>Competition badges</summary>
 
 [![Entry in the inaugural Cheotseon competition](https://silsokplus.com/assets/expo/badge-1st.svg?v=2)](https://cheotseon.com/?booth=entry-mxphx02a-6lfkr&utm_source=badge&utm_medium=embed)
 
 [![Hanpyeong live voting badge for Cheotseon](https://cheotseon.com/api/expo/badge?slug=entry-mxphx02a-6lfkr)](https://cheotseon.com/?booth=entry-mxphx02a-6lfkr&utm_source=badge&utm_medium=embed)
+
+</details>
+
+### Development
+
+<a href="https://github.com/jo-seungho/jo-seungho/actions/workflows/profile-activity.yml"><img src="https://raw.githubusercontent.com/jo-seungho/jo-seungho/dev/assets/activity.svg" width="100%" alt="Commit activity on the default branches of Flow Sentinel and Hanpyeong for the 14 days ending with the latest project update."></a>
+
+<sub>Default branch commits over 14 days ending with the latest update. Checked daily by [GitHub Actions](https://github.com/jo-seungho/jo-seungho/actions/workflows/profile-activity.yml).</sub>
+
+<img src="https://raw.githubusercontent.com/jo-seungho/jo-seungho/dev/assets/tools.svg" width="100%" alt="AI tools: Claude Code, MCP, Deep Agents. Frontend: JavaScript, React, Nexacro. Backend: Java, Spring Boot, MyBatis, Python. Data: PostgreSQL, Oracle.">

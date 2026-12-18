@@ -9,6 +9,14 @@
    xmlns:svg="http://www.w3.org/2000/svg">
   <title
      id="title1">Jo Seungho — AX Developer | Building software with AI agents</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      #path8 { animation: flow 1.6s linear infinite }
+      #signal { animation: route 5s ease-in-out infinite }
+    }
+    @keyframes flow { to { stroke-dashoffset: -56 } }
+    @keyframes route { 0% { stroke-dashoffset: 50 } 75%,100% { stroke-dashoffset: -610 } }
+  </style>
   <defs
      id="defs4">
     <linearGradient
@@ -92,6 +100,8 @@
          d="M591 126H653c54 0 41-82 96-82H930c44 0 49 82 91 82H1080"
          stroke="#74efc7"
          id="path7" />
+      <path id="signal" d="M591 126H653c54 0 41-82 96-82H930c44 0 49 82 91 82H1080"
+         stroke="#fff" stroke-width="5" stroke-dasharray="42 700" stroke-dashoffset="50"/>
       <path
          d="M653 126H771M869 126H980"
          stroke="#9bbed2"

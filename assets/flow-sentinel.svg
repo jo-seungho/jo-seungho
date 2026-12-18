@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 278" width="1080" height="278">
+<title>Flow Sentinel — A two-hour delivery request needs the shop owner's approval</title>
+<defs>
+  <linearGradient id="night" x2="1" y2=".25"><stop stop-color="#0b1825"/><stop offset="1" stop-color="#133646"/></linearGradient>
+  <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#80cfbd" opacity=".28"/></pattern>
+  <clipPath id="panel"><rect width="1080" height="278" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#panel)" font-family="Arial, Helvetica, sans-serif">
+  <rect width="1080" height="278" fill="url(#night)"/>
+  <rect x="532" width="548" height="278" fill="url(#grid)"/>
+  <g fill="#78f1ca">
+    <text x="40" y="53" font-size="19" font-weight="bold" letter-spacing="2.5">01　/　AI AGENTS</text>
+    <path d="M1009 55l27-27m-22 0h22v22" fill="none" stroke="#78f1ca" stroke-width="3.5"/>
+  </g>
+  <text x="37" y="123" font-size="61" letter-spacing="-2" font-weight="bold" fill="#f3fbff">Flow Sentinel</text>
+  <g fill="#c6dae3" font-size="26">
+    <text x="40" y="173">An AI assistant that knows when</text>
+    <text x="40" y="206">to ask the shop owner.</text>
+  </g>
+  <text x="40" y="250" fill="#80eaca" font-size="19" letter-spacing="1">Python　·　Deep Agents</text>
+  <g fill="none" stroke="#78edc8" stroke-width="2.5">
+    <path d="M624 123v66q0 18 18 18h37"/>
+    <path d="M668 199l9 8-9 8"/>
+    <circle cx="624" cy="158" r="6" fill="#143643"/>
+  </g>
+  <rect x="570" y="32" width="403" height="99" rx="17" fill="#f1f8fb"/>
+  <circle cx="617" cy="81" r="28" fill="#b7f5df"/>
+  <path d="M603 71h28v19h-17l-8 6v-6h-3z" stroke="#10483e" fill="none" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M610 78h14m-14 6h9" stroke="#10483e" stroke-width="2.5"/>
+  <g fill="#102837" font-size="23" font-weight="bold">
+    <text x="661" y="75">Can you deliver a bouquet</text>
+    <text x="661" y="104">within two hours?</text>
+  </g>
+  <rect x="690" y="161" width="346" height="89" rx="16" fill="#0e202e" stroke="#497e80" stroke-width="1.6"/>
+  <circle cx="730" cy="206" r="19" fill="#463527"/>
+  <path d="M725 199v14m10-14v14" stroke="#ffbb83" stroke-width="4" stroke-linecap="round"/>
+  <text x="766" y="194" fill="#ffc18b" font-weight="bold" font-size="16" letter-spacing="2">RUSH ORDER</text>
+  <text x="766" y="225" fill="#f4f9fc" font-size="22" font-weight="bold">Ask the owner first</text>
+</g>
+</svg>
