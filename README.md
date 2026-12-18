@@ -14,14 +14,11 @@ I use skills and plugins to automate recurring tasks and MCP to connect agents t
 
 [**Try Hanpyeong ↗**](https://jo-seungho.github.io/hanpyeong/)　·　[Source code](https://github.com/jo-seungho/hanpyeong)　·　[Cheotseon entry](https://cheotseon.com/?booth=entry-mxphx02a-6lfkr)
 
-<details>
-<summary>Competition badges</summary>
+#### Competition badges
 
 [![Entry in the inaugural Cheotseon competition](https://silsokplus.com/assets/expo/badge-1st.svg?v=2)](https://cheotseon.com/?booth=entry-mxphx02a-6lfkr&utm_source=badge&utm_medium=embed)
 
 [![Hanpyeong live voting badge for Cheotseon](https://cheotseon.com/api/expo/badge?slug=entry-mxphx02a-6lfkr)](https://cheotseon.com/?booth=entry-mxphx02a-6lfkr&utm_source=badge&utm_medium=embed)
-
-</details>
 
 ### Development
 
