@@ -1,0 +1,35 @@
+name: Refresh featured project activity
+on:
+  schedule:
+    - cron: '17 21 * * *' # 06:17 KST
+  workflow_dispatch:
+  push:
+    branches: [dev]
+    paths:
+      - 'scripts/activity.py'
+      - '.github/workflows/profile-activity.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/dev' && github.repository == 'jo-seungho/jo-seungho'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read public activity
+        run: python3 scripts/activity.py
+      - name: Publish only changed activity
+        run: |
+          git add -- assets/activity.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh featured project activity' -- assets/activity.svg
+          git push origin HEAD:dev
