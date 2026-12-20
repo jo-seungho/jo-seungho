@@ -24,6 +24,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Read public activity
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: python3 scripts/activity.py
       - name: Publish only changed activity
         run: |
