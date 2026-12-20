@@ -1,5 +1,6 @@
 """Render the two featured projects' public default-branch activity."""
 import json
+import os
 import re
 from collections import Counter
 from datetime import datetime, timedelta, timezone
@@ -12,9 +13,13 @@ DAYS = 14
 
 
 def get(endpoint):
-    # Unauthenticated requests can only see public repositories.
-    req = Request("https://api.github.com/repos/jo-seungho/" + endpoint,
-                  headers={"User-Agent": "jo-seungho-profile"})
+    headers = {"User-Agent": "jo-seungho-profile"}
+    token = os.environ.get("GITHUB_TOKEN")
+    if token:
+        # Use the workflow token so scheduled runs stay inside the authenticated rate limit.
+        headers["Authorization"] = "Bearer " + token
+        headers["Accept"] = "application/vnd.github+json"
+    req = Request("https://api.github.com/repos/jo-seungho/" + endpoint, headers=headers)
     with urlopen(req, timeout=20) as res:
         return json.load(res)
 
