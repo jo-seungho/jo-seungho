@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 32" width="1536" height="128" shape-rendering="crispEdges">
+<title>A ginger cat chases a firefly across the rooftops</title>
+<defs>
+  <pattern id="brick" width="28" height="8" patternUnits="userSpaceOnUse">
+    <path fill="#24284b" d="M0 0h28v8H0z"/>
+    <path fill="#383958" d="M0 1h9v2H0zM10 1h13v2H10zM24 1h4v2h-4zM3 5h12v2H3zM16 5h12v2H16zM0 5h2v2H0z"/>
+  </pattern>
+</defs>
+<style>
+  @media (prefers-reduced-motion: no-preference) {
+    #run { animation: cross 17s linear infinite }
+    #paws { animation: stride .48s steps(1) infinite }
+    #body { animation: bob .48s steps(1) infinite }
+    #firefly { animation: fly 2.4s steps(6) infinite }
+    #light { animation: shine 1.2s steps(3) infinite }
+  }
+  @keyframes cross {
+    0% {transform:translate(38px,0)}
+    49.99% {transform:translate(309px,0)}
+    50% {transform:translate(337px,0) scaleX(-1)}
+    99.99% {transform:translate(66px,0) scaleX(-1)}
+    100% {transform:translate(38px,0)}
+  }
+  @keyframes stride { 0%,100% {transform:translate(0,0)} 50% {transform:translate(2px,0)} }
+  @keyframes bob { 0%,50%,100% {transform:translateY(0)} 25%,75% {transform:translateY(-1px)} }
+  @keyframes fly { 0%,100% {transform:translateY(-2px)} 50% {transform:translateY(4px)} }
+  @keyframes shine { 50% {opacity:.25} }
+</style>
+<path fill="url(#brick)" d="M0 24H384V30H382V32H2V30H0Z"/>
+<path fill="#151a39" d="M0 23H384V26H0Z"/>
+<path fill="#7e81bc" d="M0 23H384V24H0Z"/>
+<path fill="#565884" d="M0 22h38v1H0zm353 0h31v1h-31z"/>
+<g fill="#22767a">
+<path d="M3 23V15h2v4h2v-2h2v3h-2v2H3Z"/>
+<path d="M12 23V17h2v4h2v-2h2v3h-2v2H12Z"/>
+<path d="M26 23V18h2v4h2v-2h2v3h-2v2H26Z"/>
+<path d="M34 23V20h2v4h2v-2h2v3h-2v2H34Z"/>
+<path d="M349 23V20h2v4h2v-2h2v3h-2v2H349Z"/>
+<path d="M360 23V15h2v4h2v-2h2v3h-2v2H360Z"/>
+<path d="M371 23V17h2v4h2v-2h2v3h-2v2H371Z"/>
+<path d="M378 23V12h2v4h2v-2h2v3h-2v2H378Z"/>
+</g>
+<path fill="#58ce9e" d="M1 18h3v2H1zm12 2h3v2h-3zm15-4h2v5h-2zm331 1h3v3h-3zm15-1h2v5h-2zm6-5h2v5h-2z"/>
+<path fill="#fb967d" d="M26 14h2v-2h2v2h2v2h-6zm345 0h2v-2h2v2h2v2h-6z"/>
+<path fill="#ffc974" d="M3 13h3v3H3zM360 11h3v3h-3z"/>
+<g id="run" transform="translate(165 0)">
+  <g>
+    <g id="firefly">
+      <path id="light" fill="#ffba5e" d="M34 8h3V5h1v3h3v1h-3v3h-1V9h-3zM31 12h1v1h-1zM41 4h1v1h-1z"/>
+      <path fill="#ffec91" d="M36 7h3v3h-3z"/>
+    </g>
+    <g id="paws">
+      <path fill="#21203e" d="M7 19h4v4H7zM17 19h4v4h-4z"/>
+      <path fill="#ffe1aa" d="M8 20h2v2H8zM18 20h2v2h-2z"/>
+    </g>
+    <g id="body">
+      <path fill="#21203e" d="M0 9H4V13H7V12H14V6H16V8H18V10H21V8H23V6H25V18H23V21H7V19H5V17H2V15H0Z"/>
+      <path fill="#ffac5f" d="M1 10h2v4h3v2H3v-2H1zM6 14h2v-1h7V9h1v1h1v1h5v-1h1V9h1v8h-2v3H8v-2H6Z"/>
+      <path fill="#bf5e41" d="M9 13h2v3H9zm4 0h2v3h-2zm5-2h2v2h-2z"/>
+      <path fill="#fff1cf" d="M18 17h4v3h-4zm4-2h2v2h-2zM1 10h2v2H1z"/>
+      <path fill="#141429" d="M21 13h1v2h-1z"/>
+    </g>
+  </g>
+</g>
+</svg>
