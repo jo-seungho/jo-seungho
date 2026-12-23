@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/jo-seungho/jo-seungho/dev/assets/Snowbound-MiniGPT.gif" width="100%" alt="Jo Seungho · AX Developer — A tiny GPT robot walks past a sleeping cat by the fireplace as snow falls outside.">
+<img src="https://raw.githubusercontent.com/jo-seungho/jo-seungho/dev/assets/Snowbound-Trio.gif" width="100%" alt="Jo Seungho · AX Developer — GPT and Claude run and high-five by the fire. Gemini smiles beside a coffee mug while a cat sleeps and snow falls outside.">
 
 I build software with **AI agents**. I break requirements into testable features, review the code, and check how it handles edge cases.
 
